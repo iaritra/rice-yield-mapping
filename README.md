@@ -7,7 +7,7 @@ using Google Earth Engine and Python in Google Colab.
 ## Data
 - Sentinel-1 radar, Sentinel-2 optical imagery and CHIRPS rainfall (Google Earth Engine)
 - District-wise rice area and production for 2019-2022 (cleaned in wb_rice_yields_clean.csv;
-  source: [add the website or report you downloaded it from])
+  source: https://data.desagri.gov.in/website/apy-query-report-web )
 
 ## Method
 1. Rice mask from radar backscatter (early flooding, then canopy growth).
@@ -19,7 +19,7 @@ using Google Earth Engine and Python in Google Colab.
 | --- | --- | --- | --- |
 | Linear (peak NDVI) | 0.008 | 0.373 | 0.304 |
 | Random Forest | 0.335 | 0.305 | 0.229 |
-| District average (add after the check) | | | |
+| District average | 0.356 | 0.3 | 0.225 |
 
 ## Limitations
 Only 72 district-year records. District yields are used to train, so the map shows
